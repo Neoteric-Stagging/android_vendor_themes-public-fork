@@ -92,7 +92,9 @@ PRODUCT_PACKAGES += \
     ClockFontZnikomitNo24Overlay \
     ClockFontIOSOverlay \
     ClockFontHerculesOverlay \
-    ClockFontSlimOverlay \
+    ClockFontSlimOverlay
+    
+PRODUCT_PACKAGES += \
     FontAccuratistOverlay \
     FontAclonicaOverlay \
     FontAmaranteOverlay \
@@ -106,6 +108,7 @@ PRODUCT_PACKAGES += \
     FontExotwoOverlay \
     FontFifa2018Overlay \
     FontGoogleSansOverlay \
+    FontGoogleSansFlexOverlay \
     FontGrandHotelOverlay \
     FontHarmonySansOverlay \
     FontInterOverlay \
