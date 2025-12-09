@@ -2263,4 +2263,8 @@
             <axis tag="opsz" stylevalue="12.0"/>
         </font>
     </family>
+
+    <family customizationType="new-named-family" name="google-sans-flex-clock">
+      <font>GoogleSansFlexClock-Regular.ttf</font>
+    </family>
 </fonts-modification>
